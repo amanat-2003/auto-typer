@@ -1,0 +1,4 @@
+# Build artifacts & release archives
+AutoTyper.app/
+*.zip
+.DS_Store
